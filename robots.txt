@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freitaglee.github.io/sitemap.xml
