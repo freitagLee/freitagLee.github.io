@@ -186,7 +186,10 @@ function honorCard(record) {
   const grade = record.award?.grade;
   return detailCard(record, record.type === 'award' && (reviewMode || record.scope !== 'unconfirmed') ? [awardScope[record.scope]] : [], [
     [fields.grade, typeof grade === 'string' ? grade : localized(grade)],
+    [fields.honor, localized(record.award?.honor)],
     [fields.role, localized(record.roleLabel)],
+    [fields.awardBenefits, localized(record.award?.voucherLabel)],
+    [fields.studyTour, localized(record.award?.studyTour)],
     [fields.organization, record.organization],
     [fields.recordedPeriod, dateSpan(record)],
   ], relatedCardLinks(record, ['personalResearch', 'featuredResearch', 'undergraduateResearch', ...projectTypes, ...eventTypes]));

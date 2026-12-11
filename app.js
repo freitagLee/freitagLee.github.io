@@ -336,7 +336,17 @@ function render() {
 }
 
 controls.menu.addEventListener('click', () => setMenu(controls.menu.getAttribute('aria-expanded') !== 'true'));
-controls.nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+controls.nav.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  const samePage = controls.menu.getAttribute('aria-expanded') === 'true' && link.hash === location.hash &&
+    event.button === 0 && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+  setMenu(false);
+  if (samePage) {
+    event.preventDefault();
+    controls.menu.focus({ preventScroll: true });
+  }
+});
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && controls.menu.getAttribute('aria-expanded') === 'true') {
     setMenu(false);

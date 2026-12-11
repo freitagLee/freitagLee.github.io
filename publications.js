@@ -143,7 +143,10 @@ function publicationCard(record) {
   const strings = current().catalog;
   const type = publicationType(record);
   const typeLabel = record.type === 'invitedTalk' ? strings.invited : strings.types[type];
-  const heading = record.displayTitle ? localized(record.displayTitle) : preferredPublicationTitle(record);
+  const titles = record.displayTitle || record.title;
+  const heading = record.displayTitle ? localized(titles) : preferredPublicationTitle(record);
+  const title = el('h2', 'entry-title', heading);
+  if (lang === 'en' && heading === titles.ko && heading !== titles.en) title.lang = 'ko';
   const talkStatus = type === 'presentation' && strings.talkStatus[record.status];
   const statuses = [
     record.publicationNumber ? el('span', 'detail-tag publication-number', record.publicationNumber) : null,
@@ -174,7 +177,7 @@ function publicationCard(record) {
   const englishStatus = strings.titleStatus[record.englishTitleStatus];
   const card = el('article', 'publication-card',
     el('div', 'detail-tags', statuses, approval(record)),
-    el('h2', 'entry-title', heading),
+    title,
     record.displayTitleSource ? el('p', 'record-note', current().reference + ' · ' + record.displayTitleSource) : null,
     lang === 'en' && record.title.ko && heading !== record.title.ko ?
       el('p', 'record-note', record.title.ko) : null,

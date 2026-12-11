@@ -104,6 +104,7 @@ const copy = {
         registrationNumber: 'Registration number', developers: 'Developers', developmentRole: 'Development role', registrant: 'Registered holder',
         alternateTitle: 'Alternate title', projectNumber: 'Project number', program: 'Program', ministry: 'Funding ministry',
         agency: 'Funding agency', lead: 'Lead institution', organization: 'Organization', overall: 'Overall project period',
+        honor: 'Distinction', awardBenefits: 'Award benefits', studyTour: 'Travel support',
         participation: 'Personal participation', annual: 'Program-year period', recordedPeriod: 'Recorded date / period',
         role: 'Role', contribution: 'Confirmed technical contribution', grade: 'Award level' },
       ipReview: {
@@ -252,6 +253,7 @@ const copy = {
         developers: '개발자', developmentRole: '개발 역할', registrant: '등록 명의',
         alternateTitle: '다른 언어 제목', projectNumber: '과제번호', program: '사업명', ministry: '지원부처',
         agency: '전문기관', lead: '주관기관', organization: '기관', overall: '전체 과제 기간',
+        honor: '상격', awardBenefits: '부상', studyTour: '연수 지원',
         participation: '본인 참여 기간', annual: '별도 사업 연차', recordedPeriod: '기록 날짜 / 기간',
         role: '역할', contribution: '확인된 기술 기여', grade: '수상 등급' },
       ipReview: {

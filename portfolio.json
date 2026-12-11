@@ -1082,7 +1082,7 @@
       "role": "팀장 (4인 팀)",
       "roleLabel": {
         "ko": "팀장 (4인 팀)",
-        "en": "Team Leader (Four-member Team)"
+        "en": "Team Leader (4-member team)"
       },
       "status": "상장 확인",
       "description": {
@@ -1095,8 +1095,30 @@
         "grade": {
           "ko": "대상",
           "en": "Grand Prize"
+        },
+        "honor": {
+          "ko": "한국전자정보통신산업진흥회장상",
+          "en": "KEA President’s Award"
+        },
+        "voucher": {
+          "amount": 1500000,
+          "currency": "KRW",
+          "scope": "team"
+        },
+        "voucherLabel": {
+          "ko": "팀 상품권 150만 원",
+          "en": "Gift vouchers worth KRW 1,500,000 (team prize)"
+        },
+        "studyTour": {
+          "ko": "미국 해외단기연수 지원",
+          "en": "Sponsored U.S. Study Tour"
+        },
+        "cvBenefits": {
+          "ko": "부상: 팀 상품권 150만 원 및 미국 해외단기연수 지원.",
+          "en": "Award benefits: KRW 1,500,000 in team gift vouchers and a sponsored U.S. study tour."
         }
       },
+      "cvInclusion": "include",
       "relatedIds": [
         "RES-01",
         "AWD-06",
@@ -1705,8 +1727,8 @@
       "role": "공동 제작·전시",
       "status": "Selected for Poster Exhibition",
       "description": {
-        "ko": "한국전자정보통신산업진흥회(KEA) 주관 행사에 선정 포스터를 전시했습니다.",
-        "en": "Selected poster exhibited at the 6th Future Automotive Talent Festival, organized by the Korea Electronics Association (KEA), at COEX, Seoul."
+        "ko": "2024 미래형자동차 인재페스티벌 우수논문 콘테스트(한국전자정보통신산업진흥회) 포스터 논문 선정 및 COEX 컨퍼런스룸 318호 전시.",
+        "en": "Selected for poster exhibition at the 2024 Future Automotive Talent Festival Paper Contest (Korea Electronics Association), COEX Conference Room 318."
       },
       "authors": [
         "이승재",
@@ -1714,6 +1736,7 @@
         "신동혁",
         "권순범"
       ],
+      "cvInclusion": "include",
       "relatedIds": [
         "RES-10"
       ]
@@ -2140,7 +2163,7 @@
     }
   },
   "cv": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "public": {
       "en": "cv/Seung-Jae_Lee_CV_EN.pdf",
       "ko": "cv/Seung-Jae_Lee_CV_KO.pdf"
